@@ -1,2 +1,2 @@
-# Modpack-ShinobiSaga
-ModPack du serveur ShinobiSaga
+# Modpack-Lordioz
+ModPack 
